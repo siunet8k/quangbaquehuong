@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồng Nai: Discover The Legacy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="road.png">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <canvas id="webgl-background"></canvas>
+
+    <header>
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="search-input" placeholder="Tìm địa danh, đặc sản...">
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero">
+            <h1 class="hero-title">ĐỒNG NAI</h1>
+            <p class="hero-sub">HÀNH TRÌNH KHÁM PHÁ VÙNG ĐẤT 300 NĂM</p>
+        </section>
+
+        <section class="content-section">
+            <h2 class="group-label"><i class="fa-solid fa-leaf"></i> 01. Thiên Nhiên Hùng Vĩ</h2>
+            <div class="grid" id="grid-nature"></div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="group-label"><i class="fa-solid fa-landmark"></i> 02. Di Sản & Văn Hóa</h2>
+            <div class="grid" id="grid-culture"></div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="group-label"><i class="fa-solid fa-utensils"></i> 03. Tinh Hoa Ẩm Thực</h2>
+            <div class="grid" id="grid-food"></div>
+        </section>
+
+        <footer>
+            <p>© 2025 Dong Nai made by KvIr1n| <i class="fa-solid fa-heart"></i> dhv</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
